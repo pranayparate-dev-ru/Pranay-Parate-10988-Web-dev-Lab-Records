@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Inline, Internal, and External CSS Example</title>
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      margin: 20px;
+    }
+    h1 {
+      color: darkblue;
+      text-align: center;
+    }
+    p {
+      color: #333;
+    }
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+  </style>
+
+  <!-- External CSS link -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>CSS Styling Examples</h1>
+
+  <p>This page demonstrates <strong>inline</strong>, <strong>internal</strong>, and <strong>external</strong> CSS styles.</p>
+
+  <!-- Inline CSS -->
+  <h2 style="color: green; text-decoration: underline;">Inline CSS Example</h2>
+  <p style="color: red;">This paragraph is styled using inline CSS.</p>
+
+  <h2>Internal CSS Example</h2>
+  <p class="highlight">This paragraph is styled using an internal CSS class.</p>
+
+  <h2>External CSS Example</h2>
+  <p>This paragraph will be styled using an external CSS file named <code>styles.css</code>.</p>
+</body>
+</html>

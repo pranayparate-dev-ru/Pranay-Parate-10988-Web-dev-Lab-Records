@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show Hide & Toggle Class</title>
+    <style>
+        .hidden {
+            display: none;
+        }
+        .highlight {
+            color: white;
+            background-color: green;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2 id="box">This is a box</h2>
+
+    <button onclick="toggleBox()">Show / Hide</button>
+    <button onclick="toggleStyle()">Toggle Style</button>
+
+    <script>
+        function toggleBox() {
+            document.getElementById("box").classList.toggle("hidden");
+        }
+
+        function toggleStyle() {
+            document.getElementById("box").classList.toggle("highlight");
+        }
+    </script>
+</body>
+</html>

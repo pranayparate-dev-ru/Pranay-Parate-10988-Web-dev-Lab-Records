@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Webpage Example</title>
+  <style>
+    /* Mobile-first base styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background-color: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    nav {
+      background-color: #005fa3;
+      text-align: center;
+    }
+
+    nav a {
+      display: inline-block;
+      color: white;
+      text-decoration: none;
+      padding: 0.75rem 1rem;
+    }
+
+    main {
+      padding: 1rem;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .box {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    footer {
+      background-color: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 1rem;
+    }
+
+    /* Tablet screens */
+    @media (min-width: 600px) {
+      .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+      }
+
+      .box {
+        flex: 1 1 45%;
+      }
+    }
+
+    /* Desktop screens */
+    @media (min-width: 900px) {
+      nav a {
+        padding: 1rem 2rem;
+      }
+
+      .box {
+        flex: 1 1 30%;
+      }
+
+      main {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Responsive Webpage</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <main>
+    <section class="container">
+      <div class="box">Box 1: This is a flexible box that adjusts with screen size.</div>
+      <div class="box">Box 2: The layout changes as the screen gets bigger.</div>
+      <div class="box">Box 3: Mobile-first design starts small and scales up.</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Responsive Webpage Example</p>
+  </footer>
+</body>
+</html>

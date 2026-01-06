@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Conditionals and Loops</title>
+</head>
+<body>
+
+    <h2>JavaScript Conditional Statements & Loops</h2>
+    <button onclick="runExample()">Run Example</button>
+
+    <p id="output"></p>
+
+    <script>
+        function runExample() {
+            let result = "";
+            let number = 5;
+            if (number > 0) {
+                result += "Number is Positive<br>";
+            } else {
+                result += "Number is Negative<br>";
+            }
+            result += "<br>For Loop Output:<br>";
+            for (let i = 1; i <= 5; i++) {
+                result += i + " ";
+            }
+            result += "<br><br>While Loop Output:<br>";
+            let j = 1;
+            while (j <= 5) {
+                result += j + " ";
+                j++;
+            }
+
+            result += "<br><br>Do-While Loop Output:<br>";
+            let k = 1;
+            do {
+                result += k + " ";
+                k++;
+            } while (k <= 5);
+
+            document.getElementById("output").innerHTML = result;
+        }
+    </script>
+</body>
+</html>

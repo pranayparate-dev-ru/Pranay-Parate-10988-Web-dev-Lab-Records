@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create and Manipulate Elements</title>
+</head>
+<body>
+    <h2>Dynamic List</h2>
+    <ul id="list"></ul>
+
+    <button onclick="addItem()">Add Item</button>
+    <button onclick="removeItem()">Remove Item</button>
+    <button onclick="modifyItem()">Modify First Item</button>
+    <script>
+        let list = document.getElementById("list");
+
+        function addItem() {
+            let li = document.createElement("li");
+            li.innerHTML = "Item " + (list.children.length + 1);
+            list.appendChild(li);
+        }
+
+        function removeItem() {
+            if (list.lastChild) {
+                list.removeChild(list.lastChild);
+                resetNumbers();
+            }
+        }
+
+        function modifyItem() {
+            if (list.firstChild) {
+                list.firstChild.innerHTML = "Modified Item 1";
+            }
+        }
+
+        function resetNumbers() {
+            for (let i = 0; i < list.children.length; i++) {
+                list.children[i].innerHTML = "Item " + (i + 1);
+            }
+        }
+    </script>
+</body>
+</html>

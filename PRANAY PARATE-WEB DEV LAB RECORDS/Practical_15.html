@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+</head>
+<body>
+    <h2 id="title">Hello World</h2>
+    <p class="text">This is a paragraph</p>
+
+    <button onclick="changeContent()">Change Content</button>
+    <script>
+        function changeContent() {
+            document.getElementById("title").innerHTML = "DOM Updated";
+
+            document.querySelector(".text").innerHTML = "Paragraph text changed";
+
+            document.querySelector("button").innerHTML = "Updated";
+        }
+    </script>
+</body>
+</html>

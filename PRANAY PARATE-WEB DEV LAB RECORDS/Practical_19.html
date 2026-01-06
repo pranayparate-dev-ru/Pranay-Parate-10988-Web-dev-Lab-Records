@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canvas Drawing</title>
+</head>
+<body>
+
+    <canvas id="myCanvas" width="400" height="250" style="border:1px solid black;"></canvas>
+
+    <script>
+        let canvas = document.getElementById("myCanvas");
+        let ctx = canvas.getContext("2d");
+
+        ctx.fillStyle = "red";
+        ctx.fillRect(20, 20, 100, 60);
+
+        ctx.beginPath();
+        ctx.arc(200, 60, 30, 0, Math.PI * 2);
+        ctx.fillStyle = "blue";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.moveTo(50, 150);
+        ctx.lineTo(150, 150);
+        ctx.lineTo(100, 200);
+        ctx.closePath();
+        ctx.fillStyle = "green";
+        ctx.fill();
+    </script>
+
+</body>
+</html>

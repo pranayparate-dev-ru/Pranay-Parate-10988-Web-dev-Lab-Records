@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Div and Span Layout Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f0f0;
+    }
+
+    .header {
+      background-color: #007acc;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 20px;
+      gap: 20px;
+    }
+
+    .sidebar {
+      background-color: #ddd;
+      flex: 1 1 25%;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .content {
+      background-color: #fff;
+      flex: 1 1 70%;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .highlight {
+      color: #007acc;
+      font-weight: bold;
+    }
+
+    .footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Using Div and Span for Layout</h1>
+  </div>
+
+  <div class="container">
+    <div class="sidebar">
+      <h2>Sidebar</h2>
+      <p>This area can hold navigation links or other info.</p>
+    </div>
+
+    <div class="content">
+      <h2>Main Content</h2>
+      <p>This is the main area of the page. The <span class="highlight">span tag</span> is used to style part of this text differently.</p>
+      <p>You can use <span class="highlight">div</span> elements to organize sections of a webpage, and <span class="highlight">span</span> elements to style inline text.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 Div and Span Layout Example</p>
+  </div>
+</body>
+</html>

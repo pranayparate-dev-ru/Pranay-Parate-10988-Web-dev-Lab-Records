@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Selectors Demonstration</title>
+  <style>
+    /* Universal selector */
+    * {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Group selector */
+    h1, h2, p {
+      color: #333;
+    }
+
+    /* Class selector */
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    /* ID selector */
+    #special {
+      color: blue;
+      text-decoration: underline;
+    }
+
+    /* Descendant selector */
+    div p {
+      color: darkgreen;
+    }
+
+    body {
+      background-color: #f2f2f2;
+      padding: 20px;
+    }
+
+    section {
+      background: white;
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Selectors Example</h1>
+
+  <section>
+    <h2>Class Selector Example</h2>
+    <p class="highlight">This paragraph is styled using a class selector.</p>
+  </section>
+
+  <section>
+    <h2>ID Selector Example</h2>
+    <p id="special">This paragraph is styled using an ID selector.</p>
+  </section>
+
+  <section>
+    <h2>Descendant Selector Example</h2>
+    <div>
+      <p>This paragraph is inside a div, styled using a descendant selector.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Group Selector Example</h2>
+    <p>This text shares color styling with other elements due to group selectors.</p>
+  </section>
+
+  <section>
+    <h2>Universal Selector Example</h2>
+    <p>All elements have consistent margins and font because of the universal selector.</p>
+  </section>
+</body>
+</html>
